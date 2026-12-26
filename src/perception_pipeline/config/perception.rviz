@@ -1,0 +1,57 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Plane Cell Count: 12
+    - Class: rviz_default_plugins/RobotModel
+      Description Topic:
+        Value: /robot_description
+      Enabled: true
+      Name: RobotModel
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Frame Timeout: 15
+      Marker Scale: 0.25
+      Name: TF
+      Show Axes: true
+      Show Names: true
+    - Class: rviz_default_plugins/PointCloud2
+      Color Transformer: RGB8
+      Enabled: true
+      Name: RGB-D PointCloud
+      Size (m): 0.015
+      Topic:
+        Value: /camera/points
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: 3D Bounding Boxes
+      Topic:
+        Value: /perception/markers
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Name: Annotated RGB Detections
+      Topic:
+        Value: /perception/debug_image
+  Global Options:
+    Background Color: 35; 38; 45
+    Fixed Frame: map
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 4.2
+      Focal Point:
+        X: 1.4
+        Y: 0.0
+        Z: 0.3
+      Pitch: 0.45
+      Yaw: 3.14
+Window Geometry:
+  Height: 900
+  Width: 1440

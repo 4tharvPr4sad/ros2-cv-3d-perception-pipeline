@@ -1,0 +1,21 @@
+%YAML:1.0
+---
+camera_name: "rgbd_camera"
+image_width: 640
+image_height: 480
+distortion_model: "plumb_bob"
+stereo_baseline_m: 0.050
+
+camera_matrix: !!opencv-matrix
+  rows: 3
+  cols: 3
+  dt: d
+  data: [ 554.2562584220408, 0.0, 320.0,
+          0.0, 554.2562584220408, 240.0,
+          0.0, 0.0, 1.0 ]
+
+distortion_coefficients: !!opencv-matrix
+  rows: 1
+  cols: 5
+  dt: d
+  data: [ 0.0, 0.0, 0.0, 0.0, 0.0 ]
